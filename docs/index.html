@@ -201,6 +201,7 @@ html[lang=ja] body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict;
     const swap = e => { const h = words.get(norm(e.innerHTML)); if (h) e.innerHTML = h.replaceAll('|', '<wbr>'); else for (const c of e.children) if (!c.closest('svg,script')) swap(c); }; swap(document.body);
     for (const e of document.querySelectorAll('[alt],[aria-label]')) for (const n of ['alt', 'aria-label']) if (e.getAttribute(n)) e.setAttribute(n, t(e.getAttribute(n)).replaceAll('\u200b', ''));
     document.title = t(document.title); const d = document.querySelector('meta[name=description]'); d.content = t(d.content); document.querySelector('link[rel=canonical]').href += '?lang=ja';
+    const v = document.querySelector('.phone video'), m = document.querySelector('.trip > img'); v.dataset.src = 'img/play-ja.mp4'; v.poster = 'img/play-ja.webp'; m.src = 'img/map-ja.webp'; // recorded in the Japanese game
     Object.assign($('lang'), { href: '?lang=en', lang: 'en', hreflang: 'en', textContent: 'English' });
   } else root.lang = 'en';
   root.classList.add('ready');
@@ -209,7 +210,7 @@ html[lang=ja] body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict;
   label(); $('theme').onclick = () => { root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; label(); try { localStorage.setItem('takoyaki-docs-theme', root.dataset.theme); } catch {} };
   if (matchMedia('(max-width:640px)').matches) Object.assign(document.querySelector('.film video'), { poster: 'img/promo-vertical.webp', src: 'video/promo-vertical.mp4', width: 1080, height: 1920 });
   // the moving pictures: the hero after the page is ready, the phone when it comes into view; the stills stay for reduced motion and data saving
-  if (still) document.querySelector('.phone video').controls = true, document.querySelector('.phone video').src = 'img/play.mp4', document.querySelector('.phone video').preload = 'none';
+  if (still) document.querySelector('.phone video').controls = true, document.querySelector('.phone video').src = document.querySelector('.phone video').dataset.src, document.querySelector('.phone video').preload = 'none';
   else {
     const h = document.createElement('video'); Object.assign(h, { muted: true, loop: true, playsInline: true, src: matchMedia('(max-width:640px)').matches ? 'img/hero-tall.mp4' : 'img/hero-wide.mp4' }); h.setAttribute('aria-hidden', 'true');
     addEventListener('load', () => { h.oncanplay = () => { if (!h.isConnected) { document.querySelector('.hero picture').after(h); h.play().catch(() => h.remove()); } }; h.load(); });
