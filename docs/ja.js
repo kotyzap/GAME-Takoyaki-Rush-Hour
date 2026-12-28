@@ -1,5 +1,5 @@
 // The Japanese texts of the page, all in this one place: [English as in index.html, Japanese, note for the person who checks it, in English | in Japanese].
-// | in the Japanese: a line may break here. A text that is missing here stays English.
+// | in the Japanese: a line may break here, \u2060: it may not. A text that is missing here stays English.
 window.JA_TEXT = [
   // title and description
   ['Takoyaki Rush Hour, a takoyaki grilling game', 'たこ焼きラッシュアワー｜たこ焼きを焼くブラウザゲーム'],
@@ -15,23 +15,23 @@ window.JA_TEXT = [
   ['Dark', 'ダーク'],
   ['Light', 'ライト'],
   // top picture
-  ['Hungry? The queue is already here.', 'お腹すいた? |もう|行列できてるで!'],
+  ['Hungry? The queue is already here.', 'お腹すいた？|もう|行列できてるで！'],
   ['Play now', '今すぐ遊ぶ'],
   ['Free in your browser<span>, on phone and computer</span>. No account.', 'ブラウザで無料<span>、|スマホでも|パソコンでも</span>。|登録不要。'],
   // the four taps
-  ['Four taps make a takoyaki', '4回タップで|たこ焼き|一丁上がり!', 'Heading. Four taps on the grill, and one takoyaki is ready. Natural? | 見出しです。4回タップすると1個できあがり、という意味です。自然ですか？'],
+  ['Four taps make a takoyaki', '4回タップで|たこ焼き|一丁上がり！', 'Heading. Four taps on the grill, and one takoyaki is ready. Natural? | 見出しです。4回タップすると1個できあがり、という意味です。自然ですか？'],
   ['Everything happens on the grill, with one finger or the mouse.', '遊ぶ場所は|鉄板の上だけ。|指1本でも、|マウスでもOK。'],
   ['Dough', '生地'],
   ['Tap an empty hole to pour.', '空いた穴を|タップして|流し込む。'],
   ['Octopus', 'タコ'],
   ['Tap again to drop in the filling.', 'もう一度|タップして|具を入れる。'],
   ['Flip', '返す'],
-  ['Wait for the yellow ring, then turn it.', '黄色の輪が|出たら、|くるっと。'],
+  ['Wait for the yellow ring, then turn it.', '黄色のリングが|出たら、|くるっと。'],
   ['Serve', '出す'],
-  ['Yellow ring again? Off to the customer.', 'また黄色の輪が|出たら、|お客さんへ。'],
+  ['Yellow ring again? Off to the customer.', 'また黄色の|リングが|出たら、|お客さんへ。'],
   ['Burnt', '焦げ'],
-  ['Too slow? That is charcoal. Into the bin.', 'のんびりしすぎ? |それはもう炭。|ゴミ箱行き。', 'A joke about a ball that burnt. Funny, or too harsh? | 焦げたたこ焼きについての冗談です。面白いですか？きつすぎますか？'],
-  ['A yellow ring gives full points. A red ring means it is almost burnt. The game is over when three customers leave or too many takoyaki burn.', '黄色の輪なら満点。|赤の輪は|焦げる寸前。|お客さんが|3人帰るか、|焦がしすぎたら|終了です。'],
+  ['Too slow? That is charcoal. Into the bin.', 'のんびりしすぎ？|それはもう炭。|ゴミ箱行き。', 'A joke about a ball that burnt. Funny, or too harsh? | 焦げたたこ焼きについての冗談です。面白いですか？きつすぎますか？'],
+  ['A yellow ring gives full points. A red ring means it is almost burnt. The game is over when three customers leave or too many takoyaki burn.', '黄色のリングなら|満点。|赤のリングは|焦げる寸前。|お客さんが|3人帰るか、|焦がしすぎたら|終了です。'],
   // video
   ['Watch the rush', 'ラッシュを|動画で', 'Heading above the promo video. | 紹介動画の見出しです。'],
   ['22 seconds from the first dough to the last order.', '最初の生地から|最後の注文まで、|22秒。'],
@@ -43,15 +43,15 @@ window.JA_TEXT = [
   ['Fujikawaguchiko<i lang="ja">富士河口湖</i>', '富士河口湖'],
   ['Breakfast, lunch and rush hour in front of Mount Fuji.', '富士山の前で、|朝の部、|昼の部、|夜のラッシュ。'],
   ['Tokyo<i lang="ja">東京</i>', '東京'],
-  ['The same three shifts on a hotter grill.', '同じ三部を、|もっと熱い|鉄板で。', 'Morning, midday and evening again, only harder. | 朝・昼・夜の三部です。前の街より難しくなります。'],
+  ['The same three shifts on a hotter grill.', '朝・昼・夜、|今度は|もっと熱い|鉄板で。'],
   ['Okinawa<i lang="ja">沖縄</i>', '沖縄'],
   ['The Golden Level, one long run by the sea.', 'ゴールドステージ。|海辺で一気に|焼き続ける。'],
-  ['Osaka by night<i lang="ja">大阪</i>', '大阪、|最後の夜'],
-  ['The final. Fifty takoyaki for a very hungry street.', '最終夜。|腹ぺこの街に|50個。', 'The last level: a whole street of hungry people waits for 50 takoyaki. | 最後のステージです。お腹をすかせた街の人が50個待っています。'],
-  ['<b>Up to three stars a level:</b> one for finishing, one if no customer leaves, one if nothing burns and at least 80% of your flips are perfect.', '<b>星は|各ステージ|3つまで：</b>|クリアで1つ、|誰も帰らなければ|1つ、|焦げなしで|80%以上|ばっちり返せば|1つ。'],
+  ['Osaka by night<i lang="ja">大阪</i>', '大阪・|最後の夜！'],
+  ['The final. Fifty takoyaki for a very hungry street.', '最終夜。|腹ぺこの街に|たこ焼き50個！'],
+  ['<b>Up to three stars a level:</b> one for finishing, one if no customer leaves, one if nothing burns and at least 80% of your flips are perfect.', '<b>星は|各ステージ|3つまで：</b>|クリアで1つ、|誰も帰らなければ|1つ、|焦げなしで|80%\u2060以上を|ベストタイミングで|返せば|1つ。'],
   // stamps
   ['Collect the eki stamps', '駅スタンプを|集めよう'],
-  ['Many railway stations in Japan have their own stamps to collect. Finish a city and its stamp lands on your map. Earn every star there and it turns gold. Tap one to see.', '街をクリアすると、|地図にスタンプが|ポン。|その街の星を|全部集めると、|金色に変わります。|タップして|見てみよう。', 'The sentence that explains station stamps to foreigners is left out on purpose. | 駅スタンプの説明は、日本語では省きました。'],
+  ['Many railway stations in Japan have their own stamps to collect. Finish a city and its stamp lands on your map. Earn every star there and it turns gold. Tap one to see.', '街をクリアすると、|地図にスタンプが|ポン。|その街の星を|全部集めると、|金色に変わります。|タップして|見てみよう。'],
   ['Osaka', '大阪'],
   ['Fujikawaguchiko', '富士河口湖'],
   ['Tokyo', '東京'],
@@ -64,14 +64,14 @@ window.JA_TEXT = [
   ['Midday', '昼'],
   ['Night', '夜'],
   // endless game
-  ['Endless, for the world top 10', 'エンドレス営業で|世界トップ10へ', 'The game without an end is called エンドレス営業, as if the stand never closed. | 終わりのないモードです。店がずっと閉まらないイメージです。'],
+  ['Endless, for the world top 10', 'エンドレス営業で|世界トップ10を|目指そう！'],
   ['After your first day in Osaka the endless game opens. It never pauses, the grill gets hotter with every takoyaki, and each new morning is in the next city.', '大阪の初日を|終えると、|エンドレス営業が|開きます。|休みなし。|1個ごとに|鉄板は|熱くなり、|朝が来るたびに|次の街へ。'],
   ['Four may burn. Every ten you serve win one back.', '焦げは4個まで。|10個出すごとに|1個帳消し。'],
   ['A good run goes on the world list with three letters, and the game calls you by them: <span style="white-space:nowrap">PVL-san</span>.', 'いい記録が出たら、|アルファベット|3文字で|世界トップ10へ。|ゲームでは|「PVLさん」のように|呼ばれます。'],
   ['Loading the list…', '読み込み中…'],
-  ['Nobody yet. Be the first.', 'まだ|誰もいません。|一番乗りを|どうぞ!'],
-  ['{0} places are still free.', 'あと{0}席、|空いてます。', 'Free places in the top 10, counted like seats at a counter. Or better 枠? | トップ10の空きを、カウンター席のように数えています。「枠」のほうがいいですか？'],
-  ['One place is still free.', 'あと1席、|空いてます。'],
+  ['Nobody yet. Be the first.', 'まだ|誰もいません。|一番乗りを|どうぞ！'],
+  ['{0} places are still free.', 'あと{0}枠、|空いてます。'],
+  ['One place is still free.', 'あと1枠、|空いてます。'],
   ['The list is not available right now. You can always see it in the game.', '今は|ランキングを|表示できません。|ゲームの中で|見られます。'],
   ['-san', 'さん'],
   // voices
@@ -85,12 +85,12 @@ window.JA_TEXT = [
   ['<b>Android:</b> browser menu, then Add to Home screen', '<b>Android：</b>|メニューから|「ホーム画面に追加」'],
   ['It then opens like an app, without the browser bars.', 'アプリのように、|画面いっぱいに|開きます。'],
   // end
-  ['The grill is hot.', '鉄板、|あったまってるで!', 'Osaka dialect, like the cook. Natural? | 大将の大阪弁です。自然ですか？'],
+  ['The grill is hot.', '鉄板、|あったまってるで！'],
   ['Made by Pavel Kotyza', '制作：Pavel Kotyza'],
   ['All 4XS games', '4XSのゲーム一覧'],
   ['Support the game on Ko-fi', 'Ko-fiで応援する'],
   // only read aloud for blind visitors
-  ['Takoyaki Rush Hour, top of the page', 'たこ焼きラッシュアワー、ページの先頭'],
+  ['Takoyaki Rush Hour, top of the page', 'ページの先頭へ'],
   ['Page', 'ページ内'],
   ['Switch to dark theme', '暗い画面にする'],
   ['Switch to light theme', '明るい画面にする'],
