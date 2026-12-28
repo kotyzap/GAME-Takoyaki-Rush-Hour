@@ -26,7 +26,7 @@
 <script>try{var t=localStorage.getItem('takoyaki-docs-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
 // Japanese for browsers set to Japanese, or as chosen with the switch; ?lang=ja in a link chooses too. The texts are in ja.js
 var picked=(/[?&]lang=(ja|en)\b/.exec(location.search)||[])[1];try{picked?localStorage.setItem('takoyaki-docs-lang',picked):picked=localStorage.getItem('takoyaki-docs-lang')}catch(e){}
-if((picked||navigator.language||'').startsWith('ja')){document.documentElement.lang='ja';document.write('<script src="ja.js"><\/script>')}</script>
+if((picked||navigator.language||'').startsWith('ja')){document.documentElement.lang='ja';document.write('<link rel="preload" href="fonts/ja-a88aa521.woff2" as="font" type="font/woff2" crossorigin><script src="ja.js"><\/script>')}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Open+Sans:wght@400;600;700&display=swap">
 <style>
@@ -81,7 +81,9 @@ header .in{position:relative}footer{padding:30px 0 44px;color:var(--mute);font-s
 .stops li{grid-template-columns:1fr;gap:3px}.stops i{display:inline;margin-left:10px}.stamps{grid-template-columns:repeat(6,1fr);gap:14px 10px}.stamps li{grid-column:span 2}.stamps li:nth-child(4){grid-column:2/4}.day{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media(max-width:640px) and (max-height:740px){.hero .in{padding-top:16px;padding-bottom:18px}.demo .phone{width:204px}.hero h1{width:min(210px,56%)}.hero p{font-size:min(19px,5.2vw)}}
-html[lang=ja] :is(h3,figcaption,.btn,.home,.stops b,.top small,.calls b){font-family:inherit;font-weight:800;letter-spacing:.01em}
+/* Japanese headings and buttons: a clearer font, only with the characters in use (made by a script). It is the ExtraBold, declared as 400 so that no browser makes it bolder. */
+@font-face{font-family:"M PLUS Rounded 1c";font-weight:400;font-display:swap;src:url(fonts/ja-a88aa521.woff2) format("woff2")}
+html[lang=ja]{--pop:"M PLUS Rounded 1c","Hiragino Sans","Noto Sans JP",sans-serif}
 html[lang=ja]:not(.ready) body{visibility:hidden}
 html[lang=ja] body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,system-ui,sans-serif}html[lang=ja] :is(p,h3){text-wrap:balance}html[lang=ja] .stops b{text-wrap:balance}
 #lang{display:grid;place-items:center;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}header .in>#lang{margin-right:-14px}

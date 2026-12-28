@@ -118,7 +118,7 @@ The source code of the game is not public.
 ## Credits
 
 - [three.js](https://threejs.org), MIT License. Map data from [Natural Earth](https://www.naturalearthdata.com), public domain.
-- Fonts: [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One) and [Open Sans](https://fonts.google.com/specimen/Open+Sans), SIL Open Font License 1.1.
+- Fonts: [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One), [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) and [Open Sans](https://fonts.google.com/specimen/Open+Sans), SIL Open Font License 1.1.
 - The voices are computer generated, with Deepgram.
 
 © 2026 Pavel Kotyza · [www.4xs.dev](https://www.4xs.dev) · more games at [games.4xs.dev](https://games.4xs.dev) · [Ko-fi](https://ko-fi.com/pavelk)
