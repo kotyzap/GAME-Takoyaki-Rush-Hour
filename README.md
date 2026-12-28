@@ -32,6 +32,8 @@
 
 ---
 
+The game and the website speak English and Japanese. **[日本語はこちら](#日本語)**
+
 ## Four taps make a takoyaki
 
 | <img src="docs/img/step-dough.webp" alt="Dough in a hole of the grill" width="190"> | <img src="docs/img/step-octopus.webp" alt="Octopus and spring onion on the dough" width="190"> | <img src="docs/img/step-flip.webp" alt="A yellow ring around the dough" width="190"> | <img src="docs/img/step-serve.webp" alt="A golden ball in a yellow ring" width="190"> | <img src="docs/img/step-burnt.webp" alt="A burnt black ball" width="190"> |
@@ -93,6 +95,14 @@ Sixty takoyaki in one run by the sea. The grill gets faster with every single on
 [![Overview picture of the game: train map, grill, voices, makanai, world top 10, stamps and the Golden Level](bento/takoyaki-rush-hour-1.11.1-bento-1600.png)](bento/takoyaki-rush-hour-1.11.1-bento-3840x2160.png)
 
 <p align="center"><a href="bento/takoyaki-rush-hour-1.11.1-bento-3840x2160.png">Open in 4K</a>. Made for version 1.11.1.</p>
+
+## 日本語
+
+**お腹すいた? もう行列できてるで!**
+
+「たこ焼きラッシュアワー」は、ブラウザで遊べる無料のたこ焼きゲームです。生地を入れて、タコを入れて、くるっと返して、お待ち! 大阪から富士河口湖、東京、沖縄をめぐり、最後の夜はまた大阪へ。ダウンロードも登録もいりません。
+
+**[今すぐ遊ぶ](https://takoyaki.4xs.dev/?lang=ja)** · **[日本語のホームページ](https://takoyakigame.4xs.dev/?lang=ja)**
 
 ## What is in this repository
 
