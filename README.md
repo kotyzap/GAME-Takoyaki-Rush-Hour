@@ -40,6 +40,12 @@
 
 A yellow ring gives full points. A red ring means almost burnt. The game is over when three customers leave or too many takoyaki burn.
 
+## See it sizzle
+
+[![Rush hour on the grill in Osaka at night](docs/img/promo-horizontal.webp)](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)
+
+**[Watch the video](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)**, 22 seconds, with sound. Also [upright, for phones](https://takoyakigame.4xs.dev/video/promo-vertical.mp4).
+
 ## Ride the night train
 
 <img src="docs/img/map.webp" alt="The train map in the game: Osaka, Fujikawaguchiko, Tokyo and Okinawa" width="520">
@@ -49,8 +55,8 @@ Each level opens the next one, and every city has its own view behind the grill.
 | | Stop | What waits there | Takoyaki |
 |:---:|---|---|---:|
 | **1** | Osaka 大阪 | Your first day at the stall | 12 |
-| **2 to 4** | Fujikawaguchiko 富士河口湖 | Breakfast, lunch and rush hour at Mount Fuji | 30, 40, 40 |
-| **5 to 7** | Tokyo 東京 | The same three shifts on a hotter grill | 30, 40, 40 |
+| **2–4** | Fujikawaguchiko 富士河口湖 | Breakfast, lunch and rush hour at Mount Fuji | 30,&nbsp;40,&nbsp;40 |
+| **5–7** | Tokyo 東京 | The same three shifts on a hotter grill | 30,&nbsp;40,&nbsp;40 |
 | **8** | Okinawa 沖縄 | The Golden Level | 60 |
 | **9** | Osaka 大阪 | The final, at night | 50 |
 
@@ -93,6 +99,7 @@ Sixty takoyaki in one run by the sea. The grill gets faster with every single on
 | Folder | |
 |---|---|
 | [`docs/`](docs) | The website, one page: [`index.html`](docs/index.html) with its pictures, sounds and videos |
+| [`docs/video/`](docs/video) | The promo video, horizontal and vertical |
 | [`logo/`](logo) | The logo for light and dark backgrounds, the app icon and the favicon |
 | [`bento/`](bento) | The overview picture |
 
