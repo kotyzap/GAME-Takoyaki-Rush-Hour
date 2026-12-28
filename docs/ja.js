@@ -17,9 +17,9 @@ window.JA_TEXT = [
   // top picture
   ['Hungry? The queue is already here.', 'お腹すいた？|もう|行列できてるで！'],
   ['Play now', '今すぐ遊ぶ'],
-  ['Free in your browser<span>, on phone and computer</span>. No account.', 'ブラウザで無料<span>、|スマホでも|パソコンでも</span>。|登録不要。'],
+  ['Free in your browser<span>, on phone and computer</span>. No account.', 'ブラウザで|無料プレイ。<span>|スマホでも|パソコンでも|遊べます。</span>|登録不要。'],
   // the four taps
-  ['Four taps make a takoyaki', '4回タップで|たこ焼き|一丁上がり！', 'Heading. Four taps on the grill, and one takoyaki is ready. Natural? | 見出しです。4回タップすると1個できあがり、という意味です。自然ですか？'],
+  ['Four taps make a takoyaki', '4回タップで、|たこ焼きの|できあがり！'],
   ['Everything happens on the grill, with one finger or the mouse.', '遊ぶ場所は|鉄板の上だけ。|指1本でも、|マウスでもOK。'],
   ['Dough', '生地'],
   ['Tap an empty hole to pour.', '空いた穴を|タップして|流し込む。'],
@@ -33,7 +33,7 @@ window.JA_TEXT = [
   ['Too slow? That is charcoal. Into the bin.', 'のんびりしすぎ？|それはもう炭。|ゴミ箱行き。', 'A joke about a ball that burnt. Funny, or too harsh? | 焦げたたこ焼きについての冗談です。面白いですか？きつすぎますか？'],
   ['A yellow ring gives full points. A red ring means it is almost burnt. The game is over when three customers leave or too many takoyaki burn.', '黄色のリングなら|満点。|赤のリングは|焦げる寸前。|お客さんが|3人帰るか、|焦がしすぎたら|終了です。'],
   // video
-  ['Watch the rush', 'ラッシュを|動画で', 'Heading above the promo video. | 紹介動画の見出しです。'],
+  ['Watch the rush', '動画で|ラッシュを|見てみよう！'],
   ['22 seconds from the first dough to the last order.', '最初の生地から|最後の注文まで、|22秒。'],
   // the journey
   ['Ride the night train', '夜汽車で|行こう', 'Heading above the map. 夜汽車 is meant to sound nostalgic. Or better 夜行列車? | 地図の見出しです。「夜汽車」は懐かしい感じですか？「夜行列車」のほうがいいですか？'],
@@ -41,7 +41,7 @@ window.JA_TEXT = [
   ['Osaka<i lang="ja">大阪</i>', '大阪'],
   ['Your first day. Twelve takoyaki to learn the grill.', '初日。|まずは12個で|鉄板に慣れよう。'],
   ['Fujikawaguchiko<i lang="ja">富士河口湖</i>', '富士河口湖'],
-  ['Breakfast, lunch and rush hour in front of Mount Fuji.', '富士山の前で、|朝の部、|昼の部、|夜のラッシュ。'],
+  ['Breakfast, lunch and rush hour in front of Mount Fuji.', '富士山を|眺めながら、|朝の部、|昼の部、|夜のラッシュ！'],
   ['Tokyo<i lang="ja">東京</i>', '東京'],
   ['The same three shifts on a hotter grill.', '朝・昼・夜、|今度は|もっと熱い|鉄板で。'],
   ['Okinawa<i lang="ja">沖縄</i>', '沖縄'],
@@ -67,7 +67,7 @@ window.JA_TEXT = [
   ['Endless, for the world top 10', 'エンドレス営業で|世界トップ10を|目指そう！'],
   ['After your first day in Osaka the endless game opens. It never pauses, the grill gets hotter with every takoyaki, and each new morning is in the next city.', '大阪の初日を|終えると、|エンドレス営業が|開きます。|休みなし。|1個ごとに|鉄板は|熱くなり、|朝が来るたびに|次の街へ。'],
   ['Four may burn. Every ten you serve win one back.', '焦げは4個まで。|10個出すごとに|1個帳消し。'],
-  ['A good run goes on the world list with three letters, and the game calls you by them: <span style="white-space:nowrap">PVL-san</span>.', 'いい記録が出たら、|アルファベット|3文字で|世界トップ10へ。|ゲームでは|「PVLさん」のように|呼ばれます。'],
+  ['A good run goes on the world list with three letters, and the game calls you by them: <span style="white-space:nowrap">PVL-san</span>.', '好記録を出して、|アルファベット|3文字で|世界トップ10に|挑戦！|ゲームでは|「PVLさん」のように|呼ばれます。'],
   ['Loading the list…', '読み込み中…'],
   ['Nobody yet. Be the first.', 'まだ|誰もいません。|一番乗りを|どうぞ！'],
   ['{0} places are still free.', 'あと{0}枠、|空いてます。'],
@@ -92,8 +92,8 @@ window.JA_TEXT = [
   // only read aloud for blind visitors
   ['Takoyaki Rush Hour, top of the page', 'ページの先頭へ'],
   ['Page', 'ページ内'],
-  ['Switch to dark theme', '暗い画面にする'],
-  ['Switch to light theme', '明るい画面にする'],
+  ['Switch to dark theme', 'ダークテーマに切り替え'],
+  ['Switch to light theme', 'ライトテーマに切り替え'],
   ['The game on a phone: a hand taps the grill at lunch in Tokyo', 'スマホのゲーム画面：東京・昼の部で鉄板をタップする手'],
   ['The train map in the game: Osaka, Fujikawaguchiko, Tokyo and Okinawa with their stamps', 'ゲームの路線図：大阪、富士河口湖、東京、沖縄とスタンプ'],
   ['The grill at sunrise by the sea', '日の出の海辺の鉄板'],
