@@ -34,15 +34,15 @@
 
 ## Four taps make a takoyaki
 
-| <img src="docs/img/step-dough.webp" alt="Dough in a hole of the grill" width="190"> | <img src="docs/img/step-octopus.webp" alt="Octopus and spring onion on the dough" width="190"> | <img src="docs/img/step-flip.webp" alt="A yellow ring around the dough" width="190"> | <img src="docs/img/step-serve.webp" alt="A golden ball in a yellow ring" width="190"> |
-|:---:|:---:|:---:|:---:|
-| **Dough**<br>Tap an empty hole | **Octopus**<br>Tap again | **Flip**<br>Yellow ring? Tap | **Serve**<br>Yellow ring again? Tap |
+| <img src="docs/img/step-dough.webp" alt="Dough in a hole of the grill" width="190"> | <img src="docs/img/step-octopus.webp" alt="Octopus and spring onion on the dough" width="190"> | <img src="docs/img/step-flip.webp" alt="A yellow ring around the dough" width="190"> | <img src="docs/img/step-serve.webp" alt="A golden ball in a yellow ring" width="190"> | <img src="docs/img/step-burnt.webp" alt="A burnt black ball" width="190"> |
+|:---:|:---:|:---:|:---:|:---:|
+| **Dough**<br>Tap an empty hole | **Octopus**<br>Tap again | **Flip**<br>Yellow ring? Tap | **Serve**<br>Yellow ring again? Tap | **Burnt**<br>Too slow? Into the bin |
 
 A yellow ring gives full points. A red ring means almost burnt. The game is over when three customers leave or too many takoyaki burn.
 
 ## See it sizzle
 
-[![Rush hour on the grill in Osaka at night](docs/img/promo-horizontal.webp)](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)
+[![The promo video: the logo over takoyaki with sauce and bonito flakes](docs/img/promo-horizontal.webp)](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)
 
 **[Watch the video](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)**, 22 seconds, with sound. Also [upright, for phones](https://takoyakigame.4xs.dev/video/promo-vertical.mp4).
 
