@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Takoyaki Rush Hour, a takoyaki grilling game</title>
+<meta name="description" content="Pour, fill, flip and serve takoyaki while the orders keep coming. A free browser game that travels from Osaka past Mount Fuji to Tokyo and Okinawa.">
+<meta name="author" content="Pavel Kotyza">
+<link rel="canonical" href="https://takoyakigame.4xs.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Takoyaki Rush Hour">
+<meta property="og:description" content="Hungry? The queue is already here. Pour, fill, flip and serve in your browser.">
+<meta property="og:url" content="https://takoyakigame.4xs.dev/">
+<meta property="og:image" content="https://takoyakigame.4xs.dev/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Takoyaki Rush Hour logo beside takoyaki with sauce and bonito flakes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<script>try{var t=localStorage.getItem('takoyaki-docs-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Open+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#fff6da;--ink:#1b2756;--mute:#56608a;--line:#dfe3f0;--red:#c92d1a;--navy:#16224f;--gold:#ffc62e;--goldink:#1b2756;--pop:"Dela Gothic One",sans-serif}
+[data-theme=dark]{color-scheme:dark;--bg:#0e1535;--soft:#18224d;--ink:#fff6da;--mute:#b6bfe0;--line:#2c3869;--red:#ff7a5e;--navy:#090e26;--gold:#e9ae17}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}a{color:var(--red)}p{margin:0 0 14px;max-width:62ch}
+.in{max-width:1160px;margin:auto;padding:0 22px}section{padding:84px 0}
+h2{font:clamp(30px,4.6vw,48px)/1.12 var(--pop);margin:0 0 14px;text-wrap:balance}h3{font:20px/1.3 var(--pop);margin:0 0 4px}
+.lead{color:var(--mute);font-size:18px;margin-bottom:34px}
+:focus-visible{outline:3px solid #4a8dff;outline-offset:3px;border-radius:6px}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:24px;height:62px}
+.home{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:17px/1 var(--pop)}.home img{width:34px;height:34px}
+nav{display:flex;gap:22px;margin-left:auto}nav a{color:var(--mute);text-decoration:none;font-size:15px;font-weight:600;padding:10px 0}nav a:hover{color:var(--ink)}
+#theme{min-height:44px;min-width:62px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--ink);font:600 14px "Open Sans",sans-serif;cursor:pointer}
+.btn{display:inline-block;background:#d8331f;color:#fff;text-decoration:none;font:22px/1 var(--pop);padding:19px 34px 21px;border-radius:12px;box-shadow:0 5px 0 #8c1a0c;transition:transform .1s,box-shadow .1s}.btn:hover{background:#e23c27}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #8c1a0c}
+header .btn{font-size:15px;padding:12px 18px 13px;border-radius:9px;box-shadow:none}
+.hero{position:relative;padding:0;background:#140812;color:#fff6da;overflow:hidden}
+.hero video,.hero .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#140812f0,#140812b8 34%,#14081200 66%)}
+.hero .in{position:relative;z-index:1;min-height:min(calc(100svh - 62px),760px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:40px;padding-bottom:48px}
+.hero h1{margin:0 0 22px;width:min(470px,100%)}.hero h1 img{width:100%}
+.hero p{font-size:22px;font-weight:600;margin-bottom:24px}.hero small{font-size:15px;margin-top:20px;color:#f3e6cf}
+.how{display:grid;grid-template-columns:310px 1fr;gap:64px;align-items:center}
+.phone{border:9px solid #10131f;border-radius:38px;overflow:hidden;background:#10131f;aspect-ratio:9/16}.phone video{width:100%;height:100%;object-fit:cover}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:30px 28px}.steps li{display:grid;grid-template-columns:118px 1fr;gap:18px;align-items:center}.steps img{width:118px;height:118px;border-radius:50%;object-fit:cover}.steps p{margin:0;font-size:15.5px;line-height:1.5;color:var(--mute)}
+.over{margin:34px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.film{background:var(--soft)}.film video{width:100%;border-radius:18px;background:#140812}.map{background:var(--navy);color:#fff6da}.map .lead{color:#c3cbe6}.trip{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}.trip>img{border-radius:22px}
+.stops{list-style:none;margin:0;padding:0}.stops li{display:grid;grid-template-columns:186px 1fr;gap:18px;padding:15px 0;border-top:1px solid #35427a}.stops b{font:18px/1.35 var(--pop);font-weight:400}.stops i{display:block;font:600 14px/1.5 "Hiragino Sans","Noto Sans JP",sans-serif;color:#ffc62e}.stops span{color:#dfe4f6;font-size:16px}
+.stars{margin:20px 0 0;color:#dfe4f6}.stars b{color:#ffc62e}
+.eki{--k:#c9301e;--pap:#fffaf0;display:block;width:100%;height:auto;overflow:visible}.eki .c{fill:var(--k)}.eki .p{fill:var(--pap)}.eki .r,.eki .r2,.eki .l{fill:none;stroke:var(--k);stroke-width:4}.eki .r2{stroke-width:1.4}.eki .l{stroke-width:2.6;stroke-linecap:round}.eki text{fill:var(--k);text-anchor:middle;font-family:var(--pop)}
+.stamps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:20px}.stamps li:nth-child(odd){transform:rotate(-6deg)}.stamps li:nth-child(even){transform:translateY(16px) rotate(5deg)}
+.stamps button{width:100%;border:0;background:none;padding:6px;cursor:pointer;color:var(--ink);font:600 15px/1.3 "Open Sans",sans-serif}.stamps span{display:block;margin-top:10px}.stamps [aria-pressed=true] .eki{--k:#b07a00;--pap:#fff0b8;animation:thump .34s cubic-bezier(.3,1.3,.5,1)}
+@keyframes thump{0%{transform:scale(1.7);opacity:.2}60%{transform:scale(.92);opacity:1}}
+.gold{background:var(--gold);color:var(--goldink)}.gold .lead{color:#3d3510}.day{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0}.day figure{margin:0}.day img{border-radius:16px;width:100%}.day figcaption{font:18px/1.3 var(--pop);margin-top:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.top{list-style:none;margin:0;padding:0;font-variant-numeric:tabular-nums}.top li{display:flex;align-items:baseline;gap:16px;padding:11px 0;border-top:1px solid var(--line)}.top li:last-child{border-bottom:1px solid var(--line)}.top i{font:16px/1 var(--pop);width:26px;color:var(--mute)}.top b{font:20px/1.2 var(--pop);font-weight:400}.top b small{font-size:14px}.top em{margin-left:auto;font-style:normal;font-weight:700}
+.note{color:var(--mute);font-size:15.5px;margin-top:14px}
+.talk{background:var(--soft)}.calls{list-style:none;margin:0;padding:0;display:grid;gap:8px}.calls button{width:100%;display:flex;align-items:center;gap:16px;text-align:left;min-height:62px;border:0;border-radius:12px;background:var(--bg);color:var(--ink);padding:10px 16px;cursor:pointer;font:15.5px/1.35 "Open Sans",sans-serif}.calls svg{flex:none;width:34px;height:34px}.calls b{display:block;font:19px/1.25 var(--pop);font-weight:400}.calls button:hover b,.calls .on b{color:var(--red)}
+.lunch{display:block;width:210px;margin:4px 0 20px}
+.save{list-style:none;margin:0 0 24px;padding:0}.save li{padding:12px 0;border-top:1px solid var(--line)}
+.end{background:var(--navy);color:#fff6da;text-align:center}.end img{width:min(400px,86%);margin:0 auto 28px}.end p{margin:0 auto 26px}
+header .in{position:relative}footer{padding:30px 0 44px;color:var(--mute);font-size:15px}footer .in{display:flex;align-items:center;flex-wrap:wrap;gap:8px 26px}footer a{color:var(--ink);display:inline-block;padding:6px 0}
+@media(max-width:960px){nav{display:none}header .btn{margin-left:auto}.how,.trip,.two{grid-template-columns:1fr;gap:44px}.how .phone{width:min(290px,78%);margin:auto;order:2}}
+@media(max-width:640px){.film video{width:min(320px,100%);margin:auto}section{padding:60px 0}body{font-size:16.5px}header .in{gap:10px}.home span{display:none}
+.hero::after{background:linear-gradient(#140812e6,#140812a0 34%,#14081200 56%,#14081230 70%,#140812e0)}.hero .in{min-height:calc(100svh - 62px);justify-content:flex-start;align-items:center;text-align:center;padding-top:26px;padding-bottom:26px}.hero h1{width:min(290px,78%);margin-bottom:14px}.hero p{font-size:19px;margin:0}.hero .btn{margin-top:auto;width:100%;max-width:330px}.hero small{margin-top:14px}.hero video,.hero .still{object-position:50% 100%}
+.steps{grid-template-columns:1fr;gap:22px}.steps li,.steps img{--s:96px}.steps li{grid-template-columns:96px 1fr}.steps img{width:96px;height:96px}
+.stops li{grid-template-columns:1fr;gap:3px}.stops i{display:inline;margin-left:10px}.stamps{grid-template-columns:repeat(6,1fr);gap:14px 10px}.stamps li{grid-column:span 2}.stamps li:nth-child(4){grid-column:2/4}.day{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="home" href="#" aria-label="Takoyaki Rush Hour, top of the page"><img src="img/favicon.svg" alt="" width="34" height="34"><span>Takoyaki Rush Hour</span></a>
+  <nav aria-label="Page"><a href="#how">How to play</a><a href="#journey">The journey</a><a href="#endless">World top 10</a><a href="#calls">Voices</a></nav>
+  <a class="btn" href="https://takoyaki.4xs.dev">Play</a>
+  <button id="theme" type="button">Dark</button>
+</div></header>
+<main>
+<section class="hero">
+  <picture><source media="(max-width:640px)" srcset="img/hero-tall.webp"><img class="still" src="img/hero-wide.webp" alt="" fetchpriority="high"></picture>
+  <div class="in">
+    <h1><img src="img/logo-dark.svg" alt="Takoyaki Rush Hour" width="1284" height="746"></h1>
+    <p>Hungry? The queue is already here.</p>
+    <a class="btn" href="https://takoyaki.4xs.dev">Play now</a>
+    <small>Free in your browser, on phone and computer. No account.</small>
+  </div>
+</section>
+
+<section id="how"><div class="in how">
+  <div class="phone"><video data-src="img/play.mp4" poster="img/play.webp" muted loop playsinline aria-label="The game on a phone: a hand taps the grill at lunch in Tokyo"></video></div>
+  <div>
+    <h2>Four taps make a takoyaki</h2>
+    <p class="lead">Everything happens on the grill, with one finger or the mouse.</p>
+    <ol class="steps">
+      <li><img src="img/step-dough.webp" alt="" loading="lazy" width="118" height="118"><div><h3>Dough</h3><p>Tap an empty hole to pour.</p></div></li>
+      <li><img src="img/step-octopus.webp" alt="" loading="lazy" width="118" height="118"><div><h3>Octopus</h3><p>Tap again to drop in the filling.</p></div></li>
+      <li><img src="img/step-flip.webp" alt="" loading="lazy" width="118" height="118"><div><h3>Flip</h3><p>Wait for the yellow ring, then turn it.</p></div></li>
+      <li><img src="img/step-serve.webp" alt="" loading="lazy" width="118" height="118"><div><h3>Serve</h3><p>Yellow ring again? Off to the customer.</p></div></li>
+    </ol>
+    <p class="over">A yellow ring gives full points. A red ring means it is almost burnt. The game is over when three customers leave or too many takoyaki burn.</p>
+  </div>
+</div></section>
+
+<section id="film" class="film" hidden><div class="in">
+  <h2>Watch the rush</h2>
+  <p class="lead">22 seconds from the first dough to the last order.</p>
+  <video controls playsinline preload="none" poster="img/promo-horizontal.webp" src="video/promo-horizontal.mp4" width="1920" height="1080"></video>
+</div></section>
+
+<section id="journey" class="map"><div class="in trip">
+  <img src="img/map.webp" alt="The train map in the game: Osaka, Fujikawaguchiko, Tokyo and Okinawa with their stamps" loading="lazy" width="1400" height="1529">
+  <div>
+    <h2>Ride the night train</h2>
+    <p class="lead">Nine levels, and each one opens the next.</p>
+    <ul class="stops">
+      <li><b>Osaka<i lang="ja">大阪</i></b><span>Your first day. Twelve takoyaki to learn the grill.</span></li>
+      <li><b>Fujikawaguchiko<i lang="ja">富士河口湖</i></b><span>Breakfast, lunch and rush hour in front of Mount Fuji.</span></li>
+      <li><b>Tokyo<i lang="ja">東京</i></b><span>The same three shifts on a hotter grill.</span></li>
+      <li><b>Okinawa<i lang="ja">沖縄</i></b><span>The Golden Level, one long run by the sea.</span></li>
+      <li><b>Osaka by night<i lang="ja">大阪</i></b><span>The final. Fifty takoyaki for a very hungry street.</span></li>
+    </ul>
+    <p class="stars"><b>Up to three stars a level:</b> one for finishing, one if no customer leaves, one if nothing burns and at least 80% of your flips are perfect.</p>
+  </div>
+</div></section>
+
+<section id="stamps"><div class="in">
+  <h2>Collect the eki stamps</h2>
+  <p class="lead">Many railway stations in Japan have their own stamps to collect. Finish a city and its stamp lands on your map. Earn every star there and it turns gold. Tap one to see.</p>
+  <ul class="stamps"><li><button type="button" aria-pressed="false"><svg class="eki " viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="ink0"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="1"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.700"/><feComposite in="SourceGraphic" operator="in"/></filter></defs><circle class="p" cx="60" cy="60" r="58"/><g filter="url(#ink0)"><circle class="r" cx="60" cy="60" r="56"/><circle class="r2" cx="60" cy="60" r="51.500"/><path class="c" d="M60 14l3 5h-6zM45 27l5-8h20l5 8zM49 29h22v6H49zM39 45l7-9h28l7 9zM45 47h30v7H45zM32 65l8-10h40l8 10zM39 67h42v3l5 9H34l5-9z"/><path class="p" d="M54 30h3v4h-3zM63 30h3v4h-3zM51 49h4v4h-4zM58 49h4v4h-4zM65 49h4v4h-4z"/><circle class="p" cx="84" cy="66" r="17"/><g transform="translate(84 63) scale(0.82)"><path class="c" d="M-13 0a13 13 0 0 1 26 0c0 5-2 7-3 10 4 5 9 3 9-1h4c0 9-10 11-15 6-1 4-4 4-5 0-1 4-5 4-6 0-1 4-4 4-5 0-5 5-15 3-15-6h4c0 4 5 6 9 1-1-3-3-5-3-10z"/><circle class="p" cx="-5" r="2.6"/><circle class="p" cx="5" r="2.6"/><circle class="p" cy="6" r="2.2"/></g><text x="60" y="99" lang="ja" font-size="20">大阪</text></g></svg><span>Osaka</span></button></li><li><button type="button" aria-pressed="false"><svg class="eki " viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="ink1"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.700"/><feComposite in="SourceGraphic" operator="in"/></filter></defs><circle class="p" cx="60" cy="60" r="58"/><g filter="url(#ink1)"><circle class="r" cx="60" cy="60" r="56"/><circle class="r2" cx="60" cy="60" r="51.500"/><circle class="c" cx="84" cy="30" r="8"/><path class="c" d="M17 66C36 56 44 36 50 23q8-3 16 0c6 13 16 33 37 43z"/><path class="p" d="M50.500 25q7.500-3 15 0l8 16-6-3-4 7-5-7-5 7-4-6-7 3z"/><path class="l" d="M20 71h34M62 71h38M30 76h22M60 76h30"/><text x="60" y="99" lang="ja" font-size="14">富士河口湖</text></g></svg><span>Fujikawaguchiko</span></button></li><li><button type="button" aria-pressed="false"><svg class="eki " viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="ink2"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.700"/><feComposite in="SourceGraphic" operator="in"/></filter></defs><circle class="p" cx="60" cy="60" r="58"/><g filter="url(#ink2)"><circle class="r" cx="60" cy="60" r="56"/><circle class="r2" cx="60" cy="60" r="51.500"/><path class="c" d="M58.500 9h3v13h2l3 19h3v6h-1.500l3.500 14h4v6h-2.500l4 11h-9q-8-12-16 0h-9l4-11H44v-6h4l3.500-14H50v-6h3l3-19h2.500z"/><path class="p" d="M59 27h2l1.500 12h-5zM56.500 50h7l2 9h-11z"/><path class="c" d="M17 78V62h9V52h9l-3 26zM88 78l-3-26h7v8h11v18z"/><path class="p" d="M21 66h3v3h-3zM28 56h3v3h-3zM28 64h3v3h-3zM89 56h2v3h-2zM94 64h4v3h-4z"/><text x="60" y="99" lang="ja" font-size="20">東京</text></g></svg><span>Tokyo</span></button></li><li><button type="button" aria-pressed="false"><svg class="eki " viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="ink3"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.700"/><feComposite in="SourceGraphic" operator="in"/></filter></defs><circle class="p" cx="60" cy="60" r="58"/><g filter="url(#ink3)"><circle class="r" cx="60" cy="60" r="56"/><circle class="r2" cx="60" cy="60" r="51.500"/><circle class="c" cx="35.6" cy="58.5" r="8"/><circle class="c" cx="33.0" cy="48.0" r="8"/><circle class="c" cx="34.8" cy="37.4" r="8"/><circle class="c" cx="40.6" cy="28.3" r="8"/><circle class="c" cx="49.4" cy="22.2" r="8"/><circle class="c" cx="60.0" cy="20.0" r="8"/><circle class="c" cx="70.6" cy="22.2" r="8"/><circle class="c" cx="79.4" cy="28.3" r="8"/><circle class="c" cx="85.2" cy="37.4" r="8"/><circle class="c" cx="87.0" cy="48.0" r="8"/><circle class="c" cx="84.4" cy="58.5" r="8"/><path class="c" d="M35 38h50v24q0 17-25 17T35 62z"/><path class="p" d="M42 40q6-6 13 1l-2 5H43zM78 40q-6-6-13 1l2 5h10z"/><circle class="c" cx="49" cy="43" r="2.200"/><circle class="c" cx="71" cy="43" r="2.200"/><path class="p" d="M53 49h14l-7 7zM43 59q17 5 34 0-1 14-17 14T43 59z"/><path class="c" d="M48 59l3 7 3-6zM72 59l-3 7-3-6z"/><text x="60" y="99" lang="ja" font-size="20">沖縄</text></g></svg><span>Okinawa</span></button></li><li><button type="button" aria-pressed="false"><svg class="eki " viewBox="0 0 120 120" aria-hidden="true"><defs><filter id="ink4"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.700"/><feComposite in="SourceGraphic" operator="in"/></filter></defs><circle class="p" cx="60" cy="60" r="58"/><g filter="url(#ink4)"><circle class="r" cx="60" cy="60" r="56"/><circle class="r2" cx="60" cy="60" r="51.500"/><path class="c" transform="rotate(0 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(22.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(45 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(67.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(90 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(112.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(135 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(157.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(180 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(202.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(225 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(247.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(270 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(292.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(315 60 48)" d="M58.500 9h3l-.5 9h-2z"/><path class="c" transform="rotate(337.5 60 48)" d="M58.500 9h3l-.5 9h-2z"/><g transform="translate(60 44) scale(1.5)"><path class="c" d="M-13 0a13 13 0 0 1 26 0c0 5-2 7-3 10 4 5 9 3 9-1h4c0 9-10 11-15 6-1 4-4 4-5 0-1 4-5 4-6 0-1 4-4 4-5 0-5 5-15 3-15-6h4c0 4 5 6 9 1-1-3-3-5-3-10z"/><circle class="p" cx="-5" r="2.6"/><circle class="p" cx="5" r="2.6"/><circle class="p" cy="6" r="2.2"/></g><path class="p" d="M40 34q20-7 40 0v4q-20-7-40 0z"/><text x="60" y="99" lang="ja" font-size="16">免許皆伝</text></g></svg><span>Master of the craft</span></button></li></ul>
+</div></section>
+
+<section class="gold"><div class="in">
+  <h2>The Golden Level</h2>
+  <p class="lead">Okinawa, 60 takoyaki, no breaks. The grill gets faster with every single one, from sunrise to night.</p>
+  <div class="day">
+    <figure><img src="img/gold-morning.webp" alt="The grill at sunrise by the sea" loading="lazy" width="1000" height="765"><figcaption>Sunrise</figcaption></figure>
+    <figure><img src="img/gold-midday.webp" alt="The grill at midday with more orders" loading="lazy" width="1000" height="765"><figcaption>Midday</figcaption></figure>
+    <figure><img src="img/gold-night.webp" alt="The grill at night" loading="lazy" width="1000" height="765"><figcaption>Night</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="endless"><div class="in two">
+  <div>
+    <h2>Endless, for the world top 10</h2>
+    <p>After your first day in Osaka the endless game opens. It never pauses, the grill gets hotter with every takoyaki, and each new morning is in the next city.</p>
+    <p>Four may burn. Every ten you serve win one back.</p>
+    <p>A good run goes on the world list with three letters, and the game calls you by them: <span style="white-space:nowrap">PVL-san</span>.</p>
+  </div>
+  <div><h3 style="margin-bottom:12px">World top 10</h3><ol class="top" id="top"></ol><p class="note" id="topnote" role="status">Loading the list…</p></div>
+</div></section>
+
+<section id="calls" class="talk"><div class="in two">
+  <div>
+    <h2>The stall talks back</h2>
+    <p class="lead">In Osaka dialect, with English captions. Tap to listen.</p>
+    <ul class="calls" id="voices"></ul>
+  </div>
+  <div>
+    <h2>Makanai, your own lunch</h2>
+    <svg class="lunch" viewBox="0 0 210 84" role="img" aria-label="Tako-chan the octopus beside a plate of four takoyaki"><path transform="translate(0 4) scale(1.95)" d="M7 17a13 13 0 0 1 26 0c0 5-1 7 1 10s5 2 5 0q2 7-6 6-1 3-5 0-1 4-5 1-3 4-6 0-4 3-5-1-4 3-5 0-8 1-6-6 0 2 5 0c2-3 1-5 1-10z" fill="#d63a26"/><g fill="#fff"><circle cx="29" cy="35" r="5.500"/><circle cx="49" cy="35" r="5.500"/></g><g fill="#2a0708"><circle cx="29" cy="35" r="2.600"/><circle cx="49" cy="35" r="2.600"/></g><path d="M96 56q48 24 110 0-4 18-24 20h-62q-20-2-24-20z" fill="#fff" stroke="#cdbf9c" stroke-width="2"/><g fill="#d58a3c" stroke="#a65f1f" stroke-width="2"><circle cx="118" cy="50" r="15"/><circle cx="140" cy="50" r="15"/><circle cx="162" cy="50" r="15"/><circle cx="184" cy="50" r="15"/></g></svg>
+    <p><b lang="ja">まかない</b> is the meal a kitchen makes for its own staff. Every level comes with a little spare dough. Whatever you don’t burn becomes your lunch at the end, worth 50 points a piece.</p>
+    <h2 style="margin-top:52px">Keep it on your phone</h2>
+    <ul class="save">
+      <li><b>iPhone:</b> Share, then Add to Home Screen</li>
+      <li><b>Android:</b> browser menu, then Add to Home screen</li>
+    </ul>
+    <p class="note">It then opens like an app, without the browser bars.</p>
+  </div>
+</div></section>
+
+<section class="end"><div class="in"><img src="img/logo-dark.svg" alt="" width="1284" height="746" loading="lazy"><p>The grill is hot.</p><a class="btn" href="https://takoyaki.4xs.dev">Play now</a></div></section>
+</main>
+<footer><div class="in"><span>Made by Pavel Kotyza</span><a href="https://www.4xs.dev">www.4xs.dev</a><a href="https://games.4xs.dev">All 4XS games</a><a href="https://github.com/kotyzap/GAME-Takoyaki-Rush-Hour">GitHub</a><a href="https://ko-fi.com/pavelk">Support the game on Ko-fi</a></div></footer>
+<script>
+{
+  const $ = i => document.getElementById(i), root = document.documentElement, still = matchMedia('(prefers-reduced-motion:reduce)').matches || navigator.connection?.saveData;
+  const label = () => { const d = root.dataset.theme === 'dark'; $('theme').textContent = d ? 'Light' : 'Dark'; $('theme').ariaLabel = d ? 'Switch to light theme' : 'Switch to dark theme'; document.querySelector('meta[name=theme-color]').content = d ? '#0e1535' : '#ffffff'; };
+  label(); $('theme').onclick = () => { root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; label(); try { localStorage.setItem('takoyaki-docs-theme', root.dataset.theme); } catch {} };
+  if (matchMedia('(max-width:640px)').matches) Object.assign(document.querySelector('.film video'), { poster: 'img/promo-vertical.webp', src: 'video/promo-vertical.mp4', width: 1080, height: 1920 });
+  // the moving pictures: the hero after the page is ready, the phone when it comes into view; the stills stay for reduced motion and data saving
+  if (still) document.querySelector('.phone video').controls = true, document.querySelector('.phone video').src = 'img/play.mp4', document.querySelector('.phone video').preload = 'none';
+  else {
+    const h = document.createElement('video'); Object.assign(h, { muted: true, loop: true, playsInline: true, src: matchMedia('(max-width:640px)').matches ? 'img/hero-tall.mp4' : 'img/hero-wide.mp4' }); h.setAttribute('aria-hidden', 'true');
+    addEventListener('load', () => { h.oncanplay = () => { if (!h.isConnected) { document.querySelector('.hero picture').after(h); h.play().catch(() => h.remove()); } }; h.load(); });
+    const see = new IntersectionObserver(es => es.forEach(({ target: v, isIntersecting: on }) => { if (on) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => { v.controls = true; }); } else v.pause(); }), { rootMargin: '120px' }); see.observe(document.querySelector('.phone video'));
+  }
+  document.querySelectorAll('.stamps button').forEach(b => { b.onclick = () => b.setAttribute('aria-pressed', b.ariaPressed !== 'true'); });
+  const CALLS = [['start', 'いらっしゃい!', 'Welcome!'], ['order', 'まいど!', 'Thanks for coming!'], ['crisp', '外カリ、中トロ!', 'Crisp outside, runny inside!'], ['burnt', 'なんでやねん!', 'Oh, come on!'], ['hurry', 'まだかいな?', 'Is it ready yet?'], ['lost', 'もうええわ!', 'Forget it!'], ['thanks', 'おおきに!', 'Thank you!']], sound = new Audio();
+  $('voices').innerHTML = CALLS.map(([id, ja, en]) => `<li><button type="button" data-id="${id}"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#d8331f"/><path d="M13 10l12 7-12 7z" fill="#fff"/></svg><span><b lang="ja">${ja}</b>${en}</span></button></li>`).join('');
+  const quiet = () => $('voices').querySelectorAll('.on').forEach(b => b.classList.remove('on')); sound.onended = quiet;
+  $('voices').onclick = e => { const b = e.target.closest('button'); if (!b) return; quiet(); b.classList.add('on'); sound.src = `audio/${b.dataset.id}.mp3`; sound.play().catch(quiet); };
+  fetch('https://takoyakigame.4xs.dev/api/top').then(r => { if (!r.ok) throw 0; return r.json(); }).then(({ top }) => {
+    top.forEach((r, i) => { const li = document.createElement('li'); li.innerHTML = '<i></i><b><span></span><small>-san</small></b><em></em>'; li.querySelector('i').textContent = i + 1; li.querySelector('span').textContent = String(r.n).replace(/[^A-Z]/g, '').slice(0, 3); li.querySelector('em').textContent = Number(r.score).toLocaleString('en'); $('top').append(li); });
+    const free = 10 - top.length; $('topnote').textContent = free > 9 ? 'Nobody yet. Be the first.' : free > 1 ? `${free} places are still free.` : free ? 'One place is still free.' : '';
+  }).catch(() => { $('topnote').textContent = 'The list is not available right now. You can always see it in the game.'; });
+}
+</script>
+</body>
+</html>
