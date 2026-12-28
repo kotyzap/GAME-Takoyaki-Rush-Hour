@@ -8,7 +8,7 @@ window.JA_TEXT = [
   ['Takoyaki Rush Hour', 'たこ焼き|ラッシュアワー'],
   ['How to play', '遊び方'],
   ['Video', '動画'],
-  ['The journey', '旅のルート', 'The train journey through the cities of the game. | ゲームの街をめぐる列車の旅です。'],
+  ['The journey', '旅のルート'],
   ['World top 10', '世界トップ10'],
   ['Voices', '掛け声'],
   ['Play', '遊ぶ'],
@@ -66,7 +66,7 @@ window.JA_TEXT = [
   // endless game
   ['Endless, for the world top 10', 'エンドレス営業で|世界トップ10を|目指そう！'],
   ['After your first day in Osaka the endless game opens. It never pauses, the grill gets hotter with every takoyaki, and each new morning is in the next city.', '大阪の初日を|終えると、|エンドレス営業が|開きます。|休みなし。|1個ごとに|鉄板は|熱くなり、|朝が来るたびに|次の街へ。'],
-  ['Four may burn. Every ten you serve win one back.', '焦げは4個まで。|10個出すごとに|焦げ1個分を|帳消し。'],
+  ['Four may burn. Every ten you serve win one back.', '焦げは4個まで。|10個出すごとに、|焦げ1個分が|帳消しになる。'],
   ['A good run goes on the world list with three letters, and the game calls you by them: <span style="white-space:nowrap">PVL-san</span>.', '好記録を出して、|アルファベット|3文字で|世界トップ10に|挑戦！|ゲームでは|「PVLさん」のように|呼ばれます。'],
   ['Loading the list…', '読み込み中…'],
   ['Nobody yet. Be the first.', 'まだ|誰もいません。|一番乗りを|どうぞ！'],
@@ -75,7 +75,7 @@ window.JA_TEXT = [
   ['The list is not available right now. You can always see it in the game.', '今は|ランキングを|表示できません。|ゲームの中で|見られます。'],
   ['-san', 'さん'],
   // voices
-  ['The stall talks back', 'しゃべる|屋台', 'Heading above the voices. The stall answers you, a little cheeky. | 声を聞けるところの見出しです。屋台がしゃべる、という遊びです。'],
+  ['The stall talks back', 'しゃべる|屋台'],
   ['In Osaka dialect, with English captions. Tap to listen.', '大阪弁の掛け声を、|タップして|聞いてみて。'],
   // makanai and home screen
   ['Makanai, your own lunch', 'まかないは|自分の|お昼ごはん'],
