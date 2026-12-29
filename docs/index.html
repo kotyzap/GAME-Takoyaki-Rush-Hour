@@ -211,6 +211,7 @@ html[lang=ja] body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict;
   const label = () => { const d = root.dataset.theme === 'dark'; $('theme').textContent = t(d ? 'Light' : 'Dark'); $('theme').ariaLabel = t(d ? 'Switch to light theme' : 'Switch to dark theme'); document.querySelector('meta[name=theme-color]').content = d ? '#0e1535' : '#ffffff'; };
   label(); $('theme').onclick = () => { root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; label(); try { localStorage.setItem('takoyaki-docs-theme', root.dataset.theme); } catch {} };
   if (matchMedia('(max-width:640px)').matches) Object.assign(document.querySelector('.film video'), { poster: 'img/promo-vertical.webp', src: 'video/promo-vertical.mp4', width: 1080, height: 1920 });
+  if (JA) { const f = document.querySelector('.film video'), ja = u => u.replace(/(promo-\w+)\./, '$1-ja.'); f.poster = ja(f.getAttribute('poster')); f.src = ja(f.getAttribute('src')); }
   // the moving pictures: the hero after the page is ready, the phone when it comes into view; the stills stay for reduced motion and data saving
   if (still) document.querySelector('.phone video').controls = true, document.querySelector('.phone video').src = document.querySelector('.phone video').dataset.src, document.querySelector('.phone video').preload = 'none';
   else {

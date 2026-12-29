@@ -102,6 +102,10 @@ Sixty takoyaki in one run by the sea. The grill gets faster with every single on
 
 「たこ焼きラッシュアワー」は、ブラウザで遊べる無料のたこ焼きゲームです。生地を入れて、タコを入れて、くるっと返して、お客さんに出そう！大阪から富士河口湖、東京、沖縄をめぐり、最後の夜はまた大阪へ。ダウンロードも登録もいりません。
 
+[![プロモーション動画：ソースとかつお節のたこ焼きと、ゲームのロゴ](docs/img/promo-horizontal-ja.webp)](https://takoyakigame.4xs.dev/video/promo-horizontal-ja.mp4)
+
+**[動画を見る](https://takoyakigame.4xs.dev/video/promo-horizontal-ja.mp4)**（22秒、音あり）。[スマホ向けの縦長版](https://takoyakigame.4xs.dev/video/promo-vertical-ja.mp4)もあります。
+
 **[今すぐ遊ぶ](https://takoyaki.4xs.dev/?lang=ja)** · **[日本語のホームページ](https://takoyakigame.4xs.dev/?lang=ja)**
 
 ## What is in this repository
@@ -109,7 +113,7 @@ Sixty takoyaki in one run by the sea. The grill gets faster with every single on
 | Folder | |
 |---|---|
 | [`docs/`](docs) | The website, one page: [`index.html`](docs/index.html) with its pictures, sounds and videos |
-| [`docs/video/`](docs/video) | The promo video, horizontal and vertical |
+| [`docs/video/`](docs/video) | The promo video, horizontal and vertical, in English and Japanese (`-ja`) |
 | [`logo/`](logo) | The logo for light and dark backgrounds, the app icon and the favicon |
 | [`bento/`](bento) | The overview picture |
 
