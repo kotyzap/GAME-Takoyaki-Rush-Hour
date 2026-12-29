@@ -33,6 +33,7 @@ window.JA_TEXT = [
   ['Too slow? That is charcoal. Into the bin.', 'のんびりしすぎ？|それはもう炭。|ゴミ箱行き。'],
   ['A yellow ring gives full points. A red ring means it is almost burnt. The game is over when three customers leave or too many takoyaki burn.', '黄色のリングなら|満点。|赤のリングは|焦げる寸前。|お客さんが|3人帰るか、|焦がしすぎたら|終了です。'],
   // video
+  ['Watch the video', '動画を見る'],
   ['Watch the rush', '動画で|ラッシュを|見てみよう！'],
   ['30 seconds from the first dough to the last order.', '最初の生地から|最後の注文まで、|30秒。'],
   // the journey
