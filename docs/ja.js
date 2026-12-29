@@ -34,7 +34,7 @@ window.JA_TEXT = [
   ['A yellow ring gives full points. A red ring means it is almost burnt. The game is over when three customers leave or too many takoyaki burn.', '黄色のリングなら|満点。|赤のリングは|焦げる寸前。|お客さんが|3人帰るか、|焦がしすぎたら|終了です。'],
   // video
   ['Watch the rush', '動画で|ラッシュを|見てみよう！'],
-  ['22 seconds from the first dough to the last order.', '最初の生地から|最後の注文まで、|22秒。'],
+  ['30 seconds from the first dough to the last order.', '最初の生地から|最後の注文まで、|30秒。'],
   // the journey
   ['Ride the night train', '夜汽車で|行こう'],
   ['Nine levels, and each one opens the next.', '全9ステージ。|1つクリアすると、|次が開きます。'],

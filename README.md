@@ -46,7 +46,7 @@ A yellow ring gives full points. A red ring means almost burnt. The game is over
 
 [![The promo video: the logo over takoyaki with sauce and bonito flakes](docs/img/promo-horizontal.webp)](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)
 
-**[Watch the video](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)**, 22 seconds, with sound. Also [upright, for phones](https://takoyakigame.4xs.dev/video/promo-vertical.mp4).
+**[Watch the video](https://takoyakigame.4xs.dev/video/promo-horizontal.mp4)**, 30 seconds, with sound. Also [upright, for phones](https://takoyakigame.4xs.dev/video/promo-vertical.mp4).
 
 ## Ride the night train
 
@@ -104,7 +104,7 @@ Sixty takoyaki in one run by the sea. The grill gets faster with every single on
 
 [![プロモーション動画：ソースとかつお節のたこ焼きと、ゲームのロゴ](docs/img/promo-horizontal-ja.webp)](https://takoyakigame.4xs.dev/video/promo-horizontal-ja.mp4)
 
-**[動画を見る](https://takoyakigame.4xs.dev/video/promo-horizontal-ja.mp4)**（22秒、音あり）。[スマホ向けの縦長版](https://takoyakigame.4xs.dev/video/promo-vertical-ja.mp4)もあります。
+**[動画を見る](https://takoyakigame.4xs.dev/video/promo-horizontal-ja.mp4)**（30秒、音あり）。[スマホ向けの縦長版](https://takoyakigame.4xs.dev/video/promo-vertical-ja.mp4)もあります。
 
 **[今すぐ遊ぶ](https://takoyaki.4xs.dev/?lang=ja)** · **[日本語のホームページ](https://takoyakigame.4xs.dev/?lang=ja)**
 
